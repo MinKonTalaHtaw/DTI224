@@ -1,171 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Min Kon Tala Htaw — CV</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="styles.css"/>
+<meta charset="UTF-8">
+<title>Min Kon Tala Htaw — CV</title>
+<style>
+  body {
+    font-family: "Times New Roman", serif;
+    background: #c0c0c0;
+    margin: 0;
+    padding: 0 20px;
+  }
+  .header {
+    background: #c0c0c0;
+    border-bottom: 1px solid #555;
+    padding: 20px 0;
+    text-align: center;
+  }
+  .header h1 {
+    font-size: 28px;
+    margin: 0;
+  }
+  .section {
+    border-bottom: 1px solid #555;
+    padding: 20px 0;
+  }
+  .section h2 {
+    font-size: 20px;
+    margin: 0 0 10px 0;
+  }
+  ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  li {
+    margin-bottom: 6px;
+  }
+  .exp-entry {
+    margin-bottom: 10px;
+  }
+  a {
+    color: #00e;
+  }
+</style>
 </head>
 <body>
-  <div class="cv-wrapper">
 
-    <!-- SIDEBAR -->
-    <aside class="sidebar">
-      <div>
-        <div class="avatar">MK</div>
-        <div class="sidebar-name">
-          <h2>Min Kon Tala Htaw</h2>
-          <p class="role">Marketing &amp; Design Intern</p>
-        </div>
-      </div>
-
-      <hr class="sidebar-divider"/>
-
-      <div class="sidebar-section">
-        <h3>Pages</h3>
-        <ul class="nav-list">
-          <li><a href="mkth_resume.html" class="active">Résumé</a></li>
-          <li><a href="mkth_hobby.html">Hobbies &amp; Interests</a></li>
-        </ul>
-      </div>
-
-      <hr class="sidebar-divider"/>
-
-      <div class="sidebar-section">
-        <h3>Contact</h3>
-        <ul class="contact-list">
-          <li>091-234-5678</li>
-          <li>minkontala.h@gmail.com</li>
-          <li>Chiang Mai, Thailand</li>
-        </ul>
-      </div>
-
-      <hr class="sidebar-divider"/>
-
-      <div class="sidebar-section">
-        <h3>Languages</h3>
-        <ul class="lang-list">
-          <li><span class="lang-name">Burmese</span> — Native</li>
-          <li><span class="lang-name">English</span> — Fluent</li>
-          <li><span class="lang-name">Thai</span> — Basic</li>
-        </ul>
-      </div>
-
-      <hr class="sidebar-divider"/>
-
-      <div class="sidebar-section">
-        <h3>Certifications</h3>
-        <div class="cert-list">
-          <div class="cert-item">
-            <p class="cert-name">Digital Marketing Fundamentals</p>
-            <p class="cert-org">Google Digital Garage</p>
-            <span class="cert-badge done">Completed</span>
-          </div>
-          <div class="cert-item">
-            <p class="cert-name">UI/UX Design Basics</p>
-            <p class="cert-org">Coursera</p>
-            <span class="cert-badge progress">In progress</span>
-          </div>
-        </div>
-      </div>
-    </aside>
-
-    <!-- MAIN -->
-    <main class="main">
-
-      <div class="main-header">
-        <h1>Min Kon <em>Tala</em> Htaw</h1>
-        <div class="contact-line">
-          <span>Chiang Mai, Thailand</span>
-          <span>091-234-5678</span>
-          <span>minkontala.h@gmail.com</span>
-        </div>
-      </div>
-
-      <!-- PROFILE -->
-      <div class="section">
-        <p class="section-label">Profile</p>
-        <p class="profile-text">
-          A creative, detail-oriented student with a growing interest in marketing, design, and
-          brand storytelling. Comfortable juggling multiple small projects at once and enjoys
-          turning rough ideas into polished, presentable work. Looking for an internship where
-          I can apply what I've learned in the classroom to real campaigns and real audiences.
-        </p>
-      </div>
-
-      <!-- EXPERIENCE -->
-      <div class="section">
-        <p class="section-label">Experience</p>
-
-        <div class="exp-item">
-          <div class="exp-meta">
-            <p class="year">2025</p>
-            <p class="location">Chiang Mai</p>
-          </div>
-          <div class="exp-content">
-            <h4>Sunflower Café &amp; Roastery</h4>
-            <p class="job-title">Social Media &amp; Content Assistant</p>
-            <ul class="exp-bullets">
-              <li>Planned and scheduled a monthly content calendar across Instagram and Facebook.</li>
-              <li>Shot and edited short-form video content, growing engagement by roughly 30%.</li>
-              <li>Coordinated with local suppliers for seasonal promo collaborations.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="exp-item">
-          <div class="exp-meta">
-            <p class="year">2024</p>
-            <p class="location">Chiang Mai</p>
-          </div>
-          <div class="exp-content">
-            <h4>University Student Council</h4>
-            <p class="job-title">Event Publicity Lead</p>
-            <ul class="exp-bullets">
-              <li>Designed posters and digital assets for 5+ campus events using Canva and Figma.</li>
-              <li>Managed a small volunteer team for event-day setup and coordination.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- EDUCATION -->
-      <div class="section">
-        <p class="section-label">Education</p>
-
-        <div class="edu-item">
-          <div>
-            <p class="edu-degree">B.A. Communication &amp; Media Studies</p>
-            <p class="edu-sub">Chiang Mai University</p>
-          </div>
-          <p class="edu-year">2023 – Present</p>
-        </div>
-
-        <div class="edu-item">
-          <div>
-            <p class="edu-degree">High School Diploma</p>
-            <p class="edu-sub">Yangon International School</p>
-          </div>
-          <p class="edu-year">2019 – 2023</p>
-        </div>
-      </div>
-
-      <!-- SKILLS -->
-      <div class="section">
-        <p class="section-label">Skills</p>
-        <div class="skills-grid">
-          <span class="skill-tag">Canva</span>
-          <span class="skill-tag">Figma</span>
-          <span class="skill-tag">Content Writing</span>
-          <span class="skill-tag">Social Media Strategy</span>
-          <span class="skill-tag">Video Editing</span>
-          <span class="skill-tag">Photography</span>
-          <span class="skill-tag">Public Speaking</span>
-        </div>
-      </div>
-
-    </main>
+  <div class="header">
+    <h1>Min Kon Tala Htaw</h1>
   </div>
+
+  <div class="section">
+    <h2>Contact:</h2>
+    <ul>
+      <li><strong>Postal Address:</strong> "Chiang Mai, Thailand"</li>
+      <li><strong>E-mail:</strong> "minkontala.h@gmail.com"</li>
+      <li><strong>Phone:</strong> "091-234-5678"</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Experience:</h2>
+    <div class="exp-entry">2025 - Present - Social Media &amp; Content Assistant at Sunflower Café &amp; Roastery, Chiang Mai. Planned and scheduled a monthly content calendar across Instagram and Facebook, shot and edited short-form video content, growing engagement by roughly 30%, and coordinated with local suppliers for seasonal promo collaborations.</div>
+    <div class="exp-entry">2024 - Event Publicity Lead at University Student Council, Chiang Mai. Designed posters and digital assets for 5+ campus events using Canva and Figma, and managed a small volunteer team for event-day setup and coordination.</div>
+  </div>
+
+  <div class="section">
+    <h2>Education:</h2>
+    <div class="exp-entry">2023 - Present - B.A. Communication &amp; Media Studies, Chiang Mai University.</div>
+    <div class="exp-entry">2019 - 2023 - High School Diploma, Yangon International School.</div>
+  </div>
+
+  <div class="section">
+    <h2>Other skill:</h2>
+    <ul>
+      <li><strong>Skills:</strong> "Canva, Figma, Content Writing, Social Media Strategy, Video Editing, Photography, Public Speaking"</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Certifications:</h2>
+    <ul>
+      <li>Digital Marketing Fundamentals — Google Digital Garage — Completed</li>
+      <li>UI/UX Design Basics — Coursera — In progress</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Languages:</h2>
+    <ul>
+      <li>Burmese — Native</li>
+      <li>English — Fluent</li>
+      <li>Thai — Basic</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Assignments</h2>
+    <ul>
+      <li><a href="unitconverter.html">Unit Converter</a></li>
+      <li><a href="Converter.html">Converter</a></li>
+      <li><a href="Grade2.html">Grade Calculator</a></li>
+      <li><a href="change1.html">Change Calculator</a></li>
+      <li><a href="Distance.html">Distance Calculator</a></li>
+    </ul>
+  </div>
+
 </body>
 </html>
