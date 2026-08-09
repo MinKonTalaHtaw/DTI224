@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assignment</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            background: #f0f0f0;
+        }
+        .box {
+            background: white;
+            width: 500px;
+            margin: 40px auto;
+            padding: 30px;
+            border: 1px solid #ccc;
+        }
+        h1 {
+            text-align: center;
+        }
+        h2 {
+            margin-top: 0;
+        }
+        input, button {
+            font-size: 16px;
+            padding: 5px;
+        }
+        button {
+            margin-left: 6px;
+        }
+        #result p {
+            margin: 4px 0;
+        }
+        #error {
+            color: #d32f2f;
+            margin-top: 10px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Assignment</h1>
+
+    <div class="box">
+        <h2>Calculate Change</h2>
+
+        Enter Amount: <input type="number" id="amount">
+        <button onclick="calculateChange()">Submit</button>
+        <button onclick="goBack()">Back</button>
+
+        <div id="error"></div>
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function calculateChange() {
+            let errorEl = document.getElementById("error");
+            let resultEl = document.getElementById("result");
+            errorEl.innerHTML = "";
+            resultEl.innerHTML = "";
+
+            let raw = document.getElementById("amount").value;
+
+            // Validation
+            if (raw === "") {
+                errorEl.innerHTML = "Please enter an amount.";
+                return;
+            }
+
+            let amount = parseInt(raw);
+
+            if (isNaN(amount)) {
+                errorEl.innerHTML = "Amount must be a valid number.";
+                return;
+            }
+
+            if (amount < 0) {
+                errorEl.innerHTML = "Amount cannot be negative.";
+                return;
+            }
+
+            // denominations from the assignment, largest to smallest
+            let denominations = [1000, 500, 100, 50, 20, 10, 5, 2, 1];
+
+            let output = "";
+
+            // for loop through each denomination
+            for (let i = 0; i < denominations.length; i++) {
+                let value = denominations[i];
+                let count = Math.floor(amount / value);
+
+                if (count > 0) {
+                    output += count + " of \u0E3F" + value + "<br>";
+                    amount = amount % value;
+                }
+            }
+
+            if (output === "") {
+                output = "No change needed.";
+            }
+
+            resultEl.innerHTML = output;
+        }
+
+        function goBack() {
+            window.history.back();
+        }
+    </script>
+
+</body>
+</html>

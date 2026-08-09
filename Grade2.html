@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Calculate Grade</title>
+<style>
+  body { font-family: "Times New Roman", serif; background: #eee; }
+  .box {
+    background: #fff;
+    width: 380px;
+    padding: 20px 25px;
+    margin: 60px auto;
+    border: 1px solid #ccc;
+  }
+  h2 { margin-top: 0; }
+  input[type="text"] { width: 100px; padding: 3px; }
+  button { padding: 4px 12px; margin-right: 6px; }
+  #result { margin-top: 15px; font-size: 16px; }
+  #error { color: #d32f2f; margin-top: 10px; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Calculate Grade</h2>
+  Enter Amount: <input type="text" id="amount">
+  <button onclick="calculateGrade()">Submit</button>
+  <button onclick="goBack()">Back</button>
+  <p id="error"></p>
+  <p id="result"></p>
+</div>
+
+<script>
+function calculateGrade() {
+  var errorEl = document.getElementById("error");
+  var resultEl = document.getElementById("result");
+  errorEl.innerHTML = "";
+  resultEl.innerHTML = "";
+
+  var raw = document.getElementById("amount").value.trim();
+
+  // Validation
+  if (raw === "") {
+    errorEl.innerHTML = "Please enter a grade amount.";
+    return;
+  }
+
+  if (isNaN(raw)) {
+    errorEl.innerHTML = "Amount must be a number.";
+    return;
+  }
+
+  var amount = Number(raw);
+
+  if (amount < 0 || amount > 100) {
+    errorEl.innerHTML = "Amount must be between 0 and 100.";
+    return;
+  }
+
+  var grade;
+
+  if (amount >= 80) {
+    grade = "A";
+  } else if (amount >= 70) {
+    grade = "B";
+  } else if (amount >= 60) {
+    grade = "C";
+  } else if (amount >= 50) {
+    grade = "D";
+  } else {
+    grade = "F";
+  }
+
+  resultEl.innerHTML = "You got an " + grade;
+}
+
+function goBack() {
+  window.history.back();
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Unit Converter</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    padding: 30px;
+  }
+  .box {
+    background: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 1px 1px 8px gray;
+  }
+  h2 {
+    text-align: center;
+  }
+  input {
+    padding: 5px;
+    width: 150px;
+  }
+  button {
+    padding: 5px 15px;
+    margin-left: 5px;
+  }
+  .result {
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  hr {
+    margin: 20px 0;
+  }
+</style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Unit Converter</h2>
+
+  <!-- LENGTH -->
+  <p>Length (inch to cm)</p>
+  <input type="text" id="lengthInput" placeholder="enter inches">
+  <button onclick="convertLength()">Convert</button>
+  <div class="result" id="lengthResult"></div>
+
+  <hr>
+
+  <!-- HEIGHT -->
+  <p>Height (feet to meter)</p>
+  <input type="text" id="heightInput" placeholder="enter feet">
+  <button onclick="convertHeight()">Convert</button>
+  <div class="result" id="heightResult"></div>
+
+  <hr>
+
+  <!-- TEMPERATURE -->
+  <p>Temperature (Celsius to Fahrenheit)</p>
+  <input type="text" id="tempInput" placeholder="enter celsius">
+  <button onclick="convertTemp()">Convert</button>
+  <div class="result" id="tempResult"></div>
+
+  <hr>
+
+  <!-- AREA -->
+  <p>Area (square meter to square feet)</p>
+  <input type="text" id="areaInput" placeholder="enter sq meter">
+  <button onclick="convertArea()">Convert</button>
+  <div class="result" id="areaResult"></div>
+
+</div>
+
+<script>
+  function convertLength() {
+    var inch = document.getElementById("lengthInput").value;
+    var cm = inch * 2.54;
+    document.getElementById("lengthResult").innerHTML = "Result: " + cm + " cm";
+  }
+
+  function convertHeight() {
+    var feet = document.getElementById("heightInput").value;
+    var meter = feet * 0.3048;
+    document.getElementById("heightResult").innerHTML = "Result: " + meter.toFixed(2) + " m";
+  }
+
+  function convertTemp() {
+    var c = document.getElementById("tempInput").value;
+    var f = (c * 9/5) + 32;
+    document.getElementById("tempResult").innerHTML = "Result: " + f + " °F";
+  }
+
+  function convertArea() {
+    var sqm = document.getElementById("areaInput").value;
+    var sqft = sqm * 10.7639;
+    document.getElementById("areaResult").innerHTML = "Result: " + sqft.toFixed(2) + " sq ft";
+  }
+</script>
+
+</body>
+</html>
